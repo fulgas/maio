@@ -390,7 +390,7 @@ test('the site\'s own labels are sentence case at a readable size: no tracked ca
 test('a change to the documentation site never makes a release, nor a line in the changelog', async () => {
   const config = await readFile(path.join(repositoryRoot, 'release-plz.toml'), 'utf8');
   const releases = new RegExp(config.match(/^release_commits = "(.+)"/m)[1].replaceAll('\\\\', '\\'));
-  for (const subject of ['fix(ui): a row fits a phone', 'feat: playlists from a mood', 'perf(live): less CPU per station', 'fix: the player keeps its song', 'refactor(api)!: the song id is a string'])
+  for (const subject of ['fix(ui): a row fits a phone', 'feat: playlists from a mood', 'perf(live): less CPU per station', 'fix: the player keeps its song', 'refactor(api)!: the song id is a string', 'build(deps): update rust crate axum to 0.9', 'fix(deps): update serde_json for RUSTSEC-2026-0649'])
     assert.ok(releases.test(subject), `${subject} makes a release`);
   for (const subject of ['fix(docs-site): labels in sentence case', 'feat(docs-site): clips in the guides', 'docs: a new guide', 'chore: tidy', 'ci: pin the runners'])
     assert.ok(!releases.test(subject), `${subject} makes no release`);

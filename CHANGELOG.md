@@ -2,6 +2,12 @@
 
 Every release of Maio, made from its Conventional Commits (see docs/project-rules.md).
 
+## [0.2.3](https://github.com/fulgas/maio/compare/v0.2.2...v0.2.3) - 2026-12-14
+
+### Fixes
+
+- *(deps)* update serde_json to 1.0.157 for RUSTSEC-2026-0649, -0650 and -0659
+
 ## [0.2.2](https://github.com/fulgas/maio/compare/v0.2.1...v0.2.2) - 2026-11-23
 
 ### Dependencies

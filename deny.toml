@@ -27,4 +27,6 @@ ignore = [
     # Unmaintained, with no safe upgrade; both come in through Leptos and thaw, not through Maio's own code.
     { id = "RUSTSEC-2024-0436", reason = "paste, through leptos and thaw" },
     { id = "RUSTSEC-2026-0173", reason = "proc-macro-error2, through leptos" },
+    # Unmaintained, with no safe upgrade; thaw depends on it too, so replacing Maio's own use would not remove it.
+    { id = "RUSTSEC-2026-0543", reason = "chrono, through Maio and thaw" },
 ]

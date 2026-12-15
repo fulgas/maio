@@ -36,7 +36,7 @@ jobs:
           save-if: ${{ github.ref == 'refs/heads/main' }}
       - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
-          tool: just,cargo-leptos@0.3.11
+          tool: just,cargo-leptos@0.3.13
       - name: Install ffmpeg (a static build, cached between runs)
         uses: federicocarboni/setup-ffmpeg@37062fbf7149fc5578d6c57e08aed62458b375d6 # v3.1
       - name: Install Chromium's system libraries

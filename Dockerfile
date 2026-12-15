@@ -1,4 +1,4 @@
-FROM rust:1-trixie@sha256:6dcfb310c01d394058c01a3ab1ce8aea6a6c2b837ec4a8d0ce388251d7abcfc5 AS build
+FROM rust:1-trixie@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2 AS build
 RUN rustup target add wasm32-unknown-unknown && cargo install --locked cargo-leptos@0.3.11
 WORKDIR /src
 COPY Cargo.toml Cargo.lock ./
